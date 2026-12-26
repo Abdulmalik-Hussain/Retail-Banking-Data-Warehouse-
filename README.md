@@ -341,7 +341,6 @@ The complete report covers:
 - Architecture trade-offs
 - Challenges and solutions
 
-[View the complete project report](https://drive.google.com/file/d/1rEkhgVX0zI-hGk0HY85SITwjdpgSfsoY/view?usp=drivesdk)
 
 ## Notebook
 
